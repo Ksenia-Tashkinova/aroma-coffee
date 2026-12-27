@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Aroma Coffee</title>
+  <script>
+    // Сохраняем полный путь и перенаправляем на index.html
+    var seg = location.pathname.split('/').filter(Boolean);
+    var repo = '/' + seg[0] + '/';
+    var full = '/' + seg.join('/');
+    location.replace(repo + 'index.html?r=' + encodeURIComponent(full));
+  </script>
+</head>
+<body>
+  <p>Перенаправление…</p>
+</body>
+</html>
